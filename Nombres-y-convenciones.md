@@ -1,6 +1,4 @@
-# Naming Conventions
-
-## General Conventions
+## General
 
 ### 1. Obligatoria (Mandatory)
 
@@ -22,7 +20,7 @@
 - **Uso de nombres plurales para colecciones**: Para variables que almacenan colecciones de elementos, es recomendable usar nombres en plural. Ejemplo: `customers`, `orders`.
 - **Longitud de nombres**: No hay una longitud específica recomendada, pero se sugiere que los nombres sean lo suficientemente descriptivos sin ser demasiado largos.
 
-## Java/Spring Specific Conventions
+## Java/Spring
 
 ### 1. Obligatoria (Mandatory)
 
