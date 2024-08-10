@@ -1,0 +1,28 @@
+## 1. Obligatoria
+
+- **Nombres de Clases en PascalCase**: Las clases deben nombrarse usando PascalCase, iniciando cada palabra con mayúscula. Ejemplo: `CustomerService`, `OrderRepository`.
+- **Constantes en MAYÚSCULAS**: Las constantes deben estar en mayúsculas separadas por guiones bajos. Ejemplo: `MAX_CONNECTIONS`, `DEFAULT_TIMEOUT`.
+- **Nombres de Paquetes en minúsculas**: Los nombres de los paquetes deben estar en minúsculas y no deben contener guiones bajos. Ejemplo: `com.company.project`.
+- **Evitar nombres de variables de un solo carácter**: Excepto en bucles pequeños, evita usar nombres de variables como `i`, `j`, `k`. Usa nombres más descriptivos.
+- **No usar palabras reservadas como identificadores**: Evitar utilizar palabras reservadas del lenguaje como nombres de variables, métodos o clases.
+
+## 2. Estricto
+
+- **Nombres de métodos en camelCase**: Los nombres de los métodos deben usar camelCase, comenzando con una letra minúscula. Ejemplo: `calculateTotal`, `findById`.
+- **Prefijo `is` para métodos booleanos**: Los métodos que devuelven un valor booleano deben comenzar con `is`, `has` o `can`. Ejemplo: `isActive`, `hasChildren`.
+- **Prefijo `get` y `set` en JavaBeans**: Los métodos de acceso (getters) y modificación (setters) deben comenzar con `get` y `set` respectivamente. Ejemplo: `getName`, `setName`.
+- **Evitar abreviaturas y siglas**: A menos que la abreviatura o sigla sea ampliamente conocida (como `URL`, `HTML`), evita usarlas para nombres de variables, métodos o clases.
+- **Nombres de métodos que indican acción**: Los nombres de métodos deben ser verbos que describen la acción que realizan. Ejemplo: `saveCustomer`, `calculateDiscount`.
+
+## 3. Guía
+
+- **Sufijo `Service` para clases de servicio**: Las clases que proporcionan lógica de negocio deben tener el sufijo `Service`. Ejemplo: `UserService`, `PaymentService`.
+- **Sufijo `Repository` para clases de persistencia**: Las clases que manejan la persistencia de datos deben tener el sufijo `Repository`. Ejemplo: `UserRepository`, `OrderRepository`.
+- **Evitar nombres redundantes**: No repetir información en el nombre de la clase o variable. Por ejemplo, si la clase está en un paquete `order`, evita nombrar la clase `OrderManager`, ya que es redundante.
+- **Nombres de variables de estado en contexto de Spring**: Al inyectar dependencias, prefiera nombres de variables que indiquen claramente su propósito. Ejemplo: `customerService`, `orderRepository`.
+
+## 4. Flexible
+
+- **Uso de nombres plurales para colecciones**: Para variables que almacenan colecciones de elementos, es recomendable usar nombres en plural. Ejemplo: `customers`, `orders`.
+- **Uso de sufijos y prefijos adicionales**: En algunos casos, el uso de sufijos o prefijos adicionales puede ayudar a la claridad del código, como `DTO`, `VO`, `Helper`, etc. Ejemplo: `CustomerDTO`, `DateHelper`.
+- **Longitud de nombres**: No hay una longitud específica recomendada, pero se sugiere que los nombres sean lo suficientemente descriptivos sin ser demasiado largos.
