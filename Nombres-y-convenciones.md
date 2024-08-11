@@ -8,7 +8,11 @@
 ### Estricto (Se deben seguir en la mayoría de los casos y romper con mucha precaución)
 
 1. **Evitar abreviaturas y siglas**: A menos que la abreviatura o sigla sea ampliamente conocida (como `URL`, `HTML`), evita usarlas para nombres de variables, métodos o clases.
-2. **Nombres de métodos que indican acción**: Los nombres de métodos deben ser verbos que describan la acción que realizan. Ejemplo: `saveCustomer`, `calculateDiscount`.
+2. **Nombres de métodos que indican acción**: Los nombres de métodos deben ser verbos que describan la acción que realizan. Ejemplo: `obtenerCliente`, `calcularFechaVencimiento`.
+3. **Nombres de métodos para operaciones de base de datos**: Usar nombres estandarizados y descriptivos para métodos que realizan operaciones comunes en la base de datos. Ejemplo:
+> * Obtener: obtener[Entidad]PorId (e.g., obtenerClientePorId)
+> * Crear: crear[Entidad] (e.g., crearCliente)
+> * Actualizar: actualizar[Entidad] (e.g., actualizarCliente)
 
 ### Guía (Se deben aplicar por defecto y romper cuando sea necesario)
 
