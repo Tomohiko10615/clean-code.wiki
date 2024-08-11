@@ -3,7 +3,6 @@
 ### Obligatoria (No se deben romper a menos que haya una razón muy importante)
 
 1. **Constantes en MAYÚSCULAS**: Las constantes deben estar en mayúsculas separadas por guiones bajos. Ejemplo: `MAX_CONNECTIONS`, `DEFAULT_TIMEOUT`.
-2. **Evitar nombres de variables de un solo carácter**: Excepto en bucles pequeños, evita usar nombres de variables como `i`, `j`, `k`. Usa nombres más descriptivos.
 
 ### Estricto (Se deben seguir en la mayoría de los casos y romper con mucha precaución)
 
@@ -16,10 +15,11 @@
 > * Contar (COUNT para obtener la cantidad): contar[Entidad] (e.g., contarClientes) o contar[Entidad]PorCondicion (e.g., contarClientesPorEstado)
 > * Validar (COUNT para validar si existe): validar[Entidad] (e.g., validarCliente)
 > * Calcular (Valores calculados): calcular[Valor] (e.g., calcularFechaVencimiento)
+4. **Evitar nombres de variables de un solo carácter**: Excepto en bucles pequeños, evita usar nombres de variables como `i`, `j`, `k`. Usa nombres más descriptivos.
 
 ### Guía (Se deben aplicar por defecto y romper cuando sea necesario)
 
-1. **Uso de nombres plurales para colecciones**: Para variables que almacenan colecciones de elementos, es recomendable usar nombres en plural. Ejemplo: `clientes`, `órdenes`.
+1. **Uso de nombres plurales para colecciones**: Para variables que almacenan colecciones de elementos, es recomendable usar nombres en plural. Ejemplo: `clientes`, `ordenes`.
 2. **Longitud de nombres**: Usar nombres lo suficientemente descriptivos sin ser demasiado largos.
 
 ### Flexible (Se recomienda su uso mayormente a criterio propio)
