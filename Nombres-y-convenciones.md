@@ -10,12 +10,12 @@
 1. **Evitar abreviaturas y siglas**: A menos que la abreviatura o sigla sea ampliamente conocida (como `URL`, `HTML`), evita usarlas para nombres de variables, métodos o clases.
 2. **Nombres de métodos que indican acción**: Los nombres de métodos deben ser verbos que describan la acción que realizan. Ejemplo: `obtenerCliente`, `calcularFechaVencimiento`.
 3. **Nombres de métodos para operaciones de base de datos**: Usar nombres estandarizados y descriptivos para métodos que realizan operaciones comunes en la base de datos. Ejemplo:
-* Obtener (SELECT): obtener[Entidad] (e.g., obtenerCliente) o obtener[Entidad]PorCondicion (e.g., obtenerClientePorId)
-* Crear (INSERT): crear[Entidad] (e.g., crearCliente)
-* Actualizar (UPDATE): actualizar[Entidad] (e.g., actualizarCliente)
-* Contar (COUNT para obtener la cantidad): contar[Entidad] (e.g., contarClientes) o contar[Entidad]PorCondicion (e.g., contarClientesPorEstado)
-* Validar (COUNT para validar si existe): validar[Entidad] (e.g., validarCliente)
-* Calcular (Valores calculados): calcular[Valor] (e.g., calcularFechaVencimiento)
+> * Obtener (SELECT): obtener[Entidad] (e.g., obtenerCliente) o obtener[Entidad]PorCondicion (e.g., obtenerClientePorId)
+> * Crear (INSERT): crear[Entidad] (e.g., crearCliente)
+> * Actualizar (UPDATE): actualizar[Entidad] (e.g., actualizarCliente)
+> * Contar (COUNT para obtener la cantidad): contar[Entidad] (e.g., contarClientes) o contar[Entidad]PorCondicion (e.g., contarClientesPorEstado)
+> * Validar (COUNT para validar si existe): validar[Entidad] (e.g., validarCliente)
+> * Calcular (Valores calculados): calcular[Valor] (e.g., calcularFechaVencimiento)
 
 ### Guía (Se deben aplicar por defecto y romper cuando sea necesario)
 
