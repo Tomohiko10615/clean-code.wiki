@@ -38,5 +38,3 @@
 1. **Uso de sufijos y prefijos adicionales**: En algunos casos, el uso de sufijos o prefijos adicionales puede ayudar a la claridad del código, como `DTO`, `VO`, `Helper`, etc. Ejemplo: `CustomerDTO`, `DateHelper`.
 
 ### Flexible (Se recomienda su uso mayormente a criterio propio)
-
-- No se especificaron pautas flexibles específicas para Java/Spring en la lista original.
