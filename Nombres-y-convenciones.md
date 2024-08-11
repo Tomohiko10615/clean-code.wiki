@@ -2,8 +2,8 @@
 
 ### Obligatoria (No se deben romper a menos que haya una razón muy importante)
 
-**1. Constantes en MAYÚSCULAS**: Las constantes deben estar en mayúsculas separadas por guiones bajos. Ejemplo: `MAX_CONNECTIONS`, `DEFAULT_TIMEOUT`.
-**2. Evitar nombres de variables de un solo carácter**: Excepto en bucles pequeños, evita usar nombres de variables como `i`, `j`, `k`. Usa nombres más descriptivos.
+1. **Constantes en MAYÚSCULAS**: Las constantes deben estar en mayúsculas separadas por guiones bajos. Ejemplo: `MAX_CONNECTIONS`, `DEFAULT_TIMEOUT`.
+2. **Evitar nombres de variables de un solo carácter**: Excepto en bucles pequeños, evita usar nombres de variables como `i`, `j`, `k`. Usa nombres más descriptivos.
 
 ### Estricto (Se deben seguir en la mayoría de los casos y romper con mucha precaución)
 
