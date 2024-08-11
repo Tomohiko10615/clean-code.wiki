@@ -24,6 +24,8 @@
 
 ### Flexible (Se recomienda su uso mayormente a criterio propio)
 
+1. **Nombres de variables, métodos y clases**: Para términos técnicos usar inglés, para términos de negocio y nombres que sean específicos del contexto de la empresa o del dominio usar el español (o el idioma que aplique).
+
 ## Java/Spring
 
 ### Obligatoria (No se deben romper a menos que haya una razón muy importante)
