@@ -35,7 +35,13 @@
 3. **Nombres de métodos en camelCase**: Los nombres de los métodos deben usar camelCase, comenzando con una letra minúscula. Ejemplo: `calcularTotal`, `obtenerOrdenes`.
 4. **Sufijo `Service` para clases de servicio**: Las clases que proporcionan lógica de negocio deben tener el sufijo `Service`. Ejemplo: `UsuarioService`, `OrdenService`.
 5. **Sufijo `Repository` para clases de persistencia**: Las clases que manejan la persistencia de datos deben tener el sufijo `Repository`. Ejemplo: `UsuarioRepository`, `OrdenRepository`.
-6. **Nombres de variables de estado en contexto de Spring**: Al inyectar dependencias, usar nombres de variables que indiquen claramente su propósito. Ejemplo: `clienteService`, `ordenRepository`.
+6. **Sufijo DTO para clases de transferencia de datos**: Las interfaces que se usan para almacenar los resultados de consultas a la base de datos deben tener el sufijo DTO. Ejemplo: UsuarioDTO, OrdenDTO.
+7. **Nombres de clases de entidad en Singular**: Las clases que representan entidades deben tener nombres en singular. Ejemplo: Cliente, Orden.
+8. **Nombres de variables de estado en contexto de Spring**: Al inyectar dependencias, usar nombres de variables que indiquen claramente su propósito. Ejemplo: `clienteService`, `ordenRepository`.
+9. **Packages para entidades que almacenan datos**: Las entidades que almacenan datos deben ubicarse en el package apropiado:
+> * model: Usa este paquete para clases que representan objetos de dominio o lógica de negocio que no están directamente vinculadas a la base de datos ni a la transferencia de datos.
+> * entity: Usa este paquete para clases que se mapean a tablas de una base de datos y están asociadas con la persistencia de datos.
+> * dto: Usa este paquete para clases que se utilizan para transferir datos entre capas de la aplicación.
 
 ### Estricto (Se deben seguir en la mayoría de los casos y romper con mucha precaución)
 
