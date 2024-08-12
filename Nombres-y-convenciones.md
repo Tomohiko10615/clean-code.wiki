@@ -41,7 +41,7 @@
 9. **Packages para entidades que almacenan datos**: Las entidades que almacenan datos deben ubicarse en el package apropiado:
 > * model: Usa este paquete para clases que representan objetos de dominio o lógica de negocio que no están directamente vinculadas a la base de datos ni a la transferencia de datos.
 > * entity: Usa este paquete para clases que se mapean a tablas de una base de datos y están asociadas con la persistencia de datos.
-> * dto: Usa este paquete para clases que se utilizan para transferir datos entre capas de la aplicación.
+> * dto: Usa este paquete para interfaces que se utilizan para transferir datos entre capas de la aplicación (e.g., almacenar los resultados de una consulta).
 
 ### Estricto (Se deben seguir en la mayoría de los casos y romper con mucha precaución)
 
