@@ -42,11 +42,12 @@
 > * model: Usa este paquete para clases que representan objetos de dominio o lógica de negocio que no están directamente vinculadas a la base de datos ni a la transferencia de datos.
 > * entity: Usa este paquete para clases que se mapean a tablas de una base de datos y están asociadas con la persistencia de datos.
 > * dto: Usa este paquete para interfaces que se utilizan para transferir datos entre capas de la aplicación (e.g., almacenar los resultados de una consulta).
-10. **No usar prefijos de tipo**: En Java, no es necesario ni recomendado usar prefijos que indiquen el tipo de la variable (como "str" para String o "int" para integer). Java es un lenguaje fuertemente tipado y orientado a objetos. No necesita prefijos de tipo como en C.
+10. **No usar prefijos de tipo**: Java es un lenguaje fuertemente tipado y orientado a objetos. No es necesario ni recomendado usar prefijos que indiquen el tipo de la variable (como "str" para String o "int" para integer).
 > **Incorrecto:**
 > int iCount = 0;
 > String strName = "Juan";
 > boolean bIsActive = true;
+
 > **Correcto:**
 > int count = 0;
 > String name = "Juan";
