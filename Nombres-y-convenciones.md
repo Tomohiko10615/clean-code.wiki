@@ -45,12 +45,12 @@
 10. **No usar prefijos de tipo**: Java es un lenguaje fuertemente tipado y orientado a objetos. No es necesario ni recomendado usar prefijos que indiquen el tipo de la variable (como "str" para String o "int" para integer).
 > **Incorrecto:**
 > int iCount = 0;
-> String strName = "Juan";
+> String strNombre = "Juan";
 > boolean bIsActive = true;
 
 > **Correcto:**
 > int count = 0;
-> String name = "Juan";
+> String nombre = "Juan";
 > boolean isActive = true;
 
 ### Estricto (Se deben seguir en la mayoría de los casos y romper con mucha precaución)
